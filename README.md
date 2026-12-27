@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/about-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 88c3ec8 duskvein / main — Add files via upload (04 Sept 2026 04:25 GMT+3). 8689c96 duskvein / main — Delete duskvein directory (04 Sept 2026 04:24 GMT+3). b01a86d duskvein / main — Delete .github/workflows directory (04 Sept 2026 04:21 GMT+3). 3069022 duskvein / main — Create static.yml (04 Sept 2026 04:19 GMT+3). 503fb42 duskvein / main — Add files via upload (04 Sept 2026 04:08 GMT+3). 7dad6cc duskvein / main — Initial commit (04 Sept 2026 03:46 GMT+3)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/about-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 60ee7f6 RelayDAG / main — Move RelayDAG into its standalone Go module and run CI from the repos… (28 Dec 2026 00:30 GMT+3). c1beee6 RelayDAG / main — Initial commit (28 Dec 2026 00:28 GMT+3). 88c3ec8 duskvein / main — Add files via upload (04 Sept 2026 04:25 GMT+3). 8689c96 duskvein / main — Delete duskvein directory (04 Sept 2026 04:24 GMT+3). b01a86d duskvein / main — Delete .github/workflows directory (04 Sept 2026 04:21 GMT+3). 3069022 duskvein / main — Create static.yml (04 Sept 2026 04:19 GMT+3)"></picture>
 </p>
 
 <p align="center">
@@ -20,12 +20,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="390" src="profile/cards/stats-light.svg" alt="Commits 12, PRs 0, Issues 0, Stars 1, Repos 2. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="390" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — JavaScript 75%, HTML 25%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="390" src="profile/cards/stats-light.svg" alt="Commits 12, PRs 0, Issues 0, Stars 1, Repos 3. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="390" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — JavaScript 69%, HTML 22%, Go 9%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/rhythm-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 2/365d · Avg 7.5/day. Peak weekday: Fri (8). Peak month: Sep (8). Commit hour chart uses 11 public commits in Asia/Kuwait; peak hour 04:00 with 5 (0% between 19:00 and 01:59)."></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/rhythm-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 2/365d · Avg 8/day. Peak weekday: Fri (8). Peak month: Sep (8). Commit hour chart uses 16 public commits in Asia/Kuwait; peak hour 18:00 with 6 (25% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/streak-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 15 (Dec 28, 2025 – Dec 27, 2026). Current streak 1d (Dec 27, 2026). Longest streak 1d (Sep 4, 2026)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/streak-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 16 (Dec 28, 2025 – Dec 27, 2026). Current streak 1d (Dec 27, 2026). Longest streak 1d (Sep 4, 2026)"></picture>
 </p>
 
 <p align="center">
