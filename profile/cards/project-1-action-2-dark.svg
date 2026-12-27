@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="315" height="91" viewBox="0 0 315 91" role="img" style="--phase:2.4s;--red:#38BDF8;--accent:#7DD3FC;--amber:#F59E0B;--shine:#E0F2FE">
+<title>neyuki — Website</title>
+<style>@font-face{font-family:'JetBrains Mono';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAARAAA8AAAAACAwAAAPmAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiAbHhwoBmA/U1RBVDYAVBEICoUAhA8LFAABNgIkAyQEIAWEXgcgG4IGyK4GbGMa+KG4bMrIzCaUHMtb1hTUN4tYxAP9mHv/T/U6Ko3rHEklrSPR6gZtoWKpiIbEkaxznT6rd6vvecCJmLEUvDUWO/1ikYjmYkHyk9Byjc+e9mvzzoBdRNQaXMfS/YhroptI6GTLhRvN/gdQLVsi+f7/n6q52cdzfFPESjUuvZT6qZqBpZ5Qp5bGAgpBp3XrWFqr2AQroBY7TC9hIK5wkgCKAAISjBQAKkJeRnAKLQxNLCCECPSEHatIEfZq3HGV7UcUcMZPxn1UAglit9ZgaX1ooS5EAhFykvRg6+I84NkeO/Hzd0/wwDSVA7r7eoI4wl7RR0JICAaaCAxh56pmE+DgZNdLGggjICxUAQRABAnQJCDQJOoBRSEY0bI9Cs7uyYizXnNTJozqLUBBQOeWVwA5QL190Tv+UTS2m2E9hUNpODnKOIxNx0fwVnjZk+lxXE3Ommx3otHtS8PKn05MGD8eGzPcqLr6SE5hCEsVLBQcLz5x4QHa9/nCHVHnlimuoX1zgGiONrLUo6w4pbbuzMT9Z8mBeXsFKiTyoRQLTurmhk94yRZ1bvovXSQCvmseG1llrLuO9orf4sMD2vdMrftId7zwvsKFxTbnPN1N6tziwgba6xWp3xvcJdRXHRfbPaMVJta3SrR6Kohma8hdrJv53lOIbnd3DPJrCzpCsJSLnR7vu2rE237Ix0QdxlejM8f75+XAzuNKesWJq17hf9P/qk/NNb+bftcwmYtVGgJ2Im9GAmrC2DjX4E+QF8pD3gVW6q1WRNzRfGqsRcjNoOYPwcn/YfXwW85Sk+H6cjOSs2Fr9r4D7nJnDYfymtM+87fzcSrFkbkjo5OuebmoqGlainGK1u2KKi9YZnYoCaHlkUUTYzPaMoe2srgwnjnYNDjaPvrY9GhW08MmlF/a3bfMfWBX+MAq5z7iCCSQFlJDCLAKcVrQBIE4Jxpl/96v0Ag9zSYSf/D9sTDw/XX9PeSfqHBtWRoDBPB5grSj/jUTQBKWm7O1HHGYwZg0hZFvqgK/Asi5g6yvSN8/LYGBgqtIoGQO3JNh75Aq/xwmyi9H0OVlp7jvSNJccYJUWLGjNMmrCVCUBFGRwn5RFWFgk85nl98o2y4vTrZMwak0No3NFmBpU62aRWbiAmyWKhbOq4rOpKo2bciEMQpbH9Muzs8ySeenqzRP4cP10Xm5LFGYLDx4NkedKnVq1QbD125Mn/Y3MTebyuG1y7yVz+Gpcxr76QKOmCaIc9SpyYMcCzMoTbwXzDDr2E0h3416OaYMdeapRCXMGqn47ucce6rIdD7VPwxabYJCKUGSWW/qQAAAAAA=) format('woff2')}
+text{font:600 1em 'JetBrains Mono',monospace;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+ .pop,.flip,.drop,.draw,.light,.rise,.spark{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-out calc(var(--d,0s) - var(--phase)) infinite both}
+ .flip{animation-name:flip}.drop{animation-name:drop}.rise{animation-name:rise}
+ .draw{animation-name:draw;transform-origin:top}.light{animation-name:light}.spark{animation-name:spark}
+ .rain{animation:rain-fall var(--rt,3.4s) linear var(--rd,0s) infinite}
+ .blink{animation:cursor-blink 1.1s steps(1,end) infinite}
+ .pulse-dot{transform-box:fill-box;transform-origin:center;animation:dot-pulse 2.4s ease-in-out infinite}
+ .eq{transform-box:fill-box;transform-origin:bottom;animation:eq-bar 1.8s ease-in-out var(--ed,0s) infinite alternate}
+ .steam{animation:steam-rise 3.2s ease-in-out var(--sd,0s) infinite}
+}
+@keyframes pop{0%,84%,100%{opacity:0;transform:scale(.12)}1.5%{opacity:1;transform:scale(1.08)}2.6%,81%{opacity:1;transform:scale(1)}}
+@keyframes rise{0%,84%,100%{opacity:0;transform:translateY(7px)}3%,81%{opacity:1;transform:none}}
+@keyframes flip{0%,84%,100%{opacity:0;transform:perspective(450px) rotateY(-89deg)}4%,81%{opacity:1;transform:none}}
+@keyframes drop{0%,84%,100%{opacity:0;transform:translateY(-24px)}1.8%,81%{opacity:1;transform:none}}
+@keyframes draw{0%,84%,100%{transform:scaleY(0)}4%,81%{transform:scaleY(1)}}
+@keyframes light{0%,84%,100%{opacity:0;transform:scale(.4)}2%,81%{opacity:1;transform:none}2%,9%,16%,81%{fill:var(--red)}12%{fill:var(--shine)}}
+@keyframes spark{0%,84%,100%{opacity:0}2%,81%{opacity:1}0%,6%{fill:var(--shine)}10%,81%{fill:var(--accent)}}
+@keyframes rain-fall{0%{transform:translate(18px,-90px);opacity:0}18%{opacity:1}82%{opacity:1}100%{transform:translate(-56px,470px);opacity:0}}
+@keyframes cursor-blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes dot-pulse{0%,100%{opacity:.95;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+@keyframes eq-bar{0%{transform:scaleY(.35)}100%{transform:scaleY(1)}}
+@keyframes steam-rise{0%{transform:translateY(2px);opacity:0}40%{opacity:.8}100%{transform:translateY(-8px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><filter id="profile-mono" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%"><feColorMatrix type="saturate" values="0"/></filter></defs><g filter="url(#profile-mono)">
+<rect x="-314" y="-32" width="628" height="122" rx="22" fill="#0E131B" stroke="#202E42" stroke-width="2"/>
+<g class="rise" style="--d:0.930s"><rect x="12" y="2" width="176" height="54" rx="11" fill="#131A26" stroke="#1E5485" stroke-width="1.5"/><path transform="translate(43.6 16)" d="M12 4H3v17h17v-9 M13 2h9v9 M22 2 10 14" stroke="#F8FAFC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="76.6" y="36" text-anchor="start" fill="#F8FAFC" style="font-size:19px">Website</text></g>
+</g></svg>

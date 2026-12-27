@@ -1,0 +1,89 @@
+{
+  "username": "CaLeb-Nguy3n",
+  "name": "W3",
+  "role": "Late-night vibe coder · macOS & Linux",
+  "location": "Vietnam",
+  "portfolio": "https://github.com/CaLeb-Nguy3n",
+  "timeZone": "Asia/Ho_Chi_Minh",
+  "stack": ["Rust", "C", "Python", "Lua", "Qt", "Linux"],
+  "vibe": {
+    "tagline": "quiet nights, warm light, doing what I enjoy.",
+    "items": [
+      { "label": "HOME", "value": "Vietnam · UTC+7" },
+      { "label": "DAILY OS", "value": "macOS & Linux" },
+      { "label": "FLOW", "value": "Late-night vibe coding" },
+      { "label": "SWEET SPOT", "value": "Small & mid-sized builds" }
+    ]
+  },
+  "mindset": [
+    "Build whatever genuinely feels fun",
+    "Keep things fast, clean & lightweight",
+    "Small crews, indie energy, zero ego",
+    "Follow curiosity, skip the noise"
+  ],
+  "projects": [
+    {
+      "name": "neyuki",
+      "badge": "SCRIPTING LANG",
+      "logo": "neyuki.png",
+      "description": "A Luau-inspired scripting language with exact integers, built-in bigint, HTTP, SQL and UI.",
+      "role": "Contributor (fork)",
+      "stack": "Rust, C, Shell",
+      "status": "Active beta fork",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CaLeb-Nguy3n/neyuki"
+        },
+        {
+          "label": "Website",
+          "url": "https://neyuki.cc/"
+        }
+      ]
+    },
+    {
+      "name": "end4-dots",
+      "badge": "DOTFILES",
+      "logo": "end4-dots.png",
+      "description": "Custom desktop shell dotfiles adapted for Fedora Asahi Remix on Apple Silicon Linux.",
+      "role": "Maintainer",
+      "stack": "QML, Shell, Python, Lua",
+      "status": "Public config",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CaLeb-Nguy3n/end4-dots-for-fedora-asahi-remix"
+        },
+        {
+          "label": "Preview soon",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "esp8266-deauther",
+      "badge": "SECURITY TOOL",
+      "logo": "esp8266-deauther.png",
+      "description": "Vietnamese-localized ESP8266 Deauther v2.6.1 tuned for ESP-01 and 1MB flash modules.",
+      "role": "Port & localization",
+      "stack": "C, C++, Python, Web UI",
+      "status": "100% VN Web GUI & CLI",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CaLeb-Nguy3n/esp8266-deauther"
+        },
+        {
+          "label": "Docs",
+          "url": "https://github.com/CaLeb-Nguy3n/esp8266-deauther#readme"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/CaLeb-Nguy3n"
+    }
+  ]
+}
