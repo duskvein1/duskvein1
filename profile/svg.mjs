@@ -11,10 +11,10 @@ export const themes = {
     surface:'#F1F5F9', shine:'#BAE6FD', rain:'#60A5FA',
   },
   dark: {
-    bg:'#0E131B', border:'#202E42', ink:'#F8FAFC', muted:'#94A3B8',
-    cells:['#161F2D','#1B3554','#1E5485','#38BDF8','#7DD3FC'],
-    amber:'#F59E0B', amberSoft:'#2A2112', ok:'#34D399',
-    surface:'#131A26', shine:'#E0F2FE', rain:'#7DD3FC',
+    bg:'#101010', border:'#444444', ink:'#FAFAFA', muted:'#C4C4C4',
+    cells:['#242424','#424242','#707070','#BABABA','#E5E5E5'],
+    amber:'#F2F2F2', amberSoft:'#282828', ok:'#DADADA',
+    surface:'#1B1B1B', shine:'#FFFFFF', rain:'#E5E5E5',
   },
 };
 

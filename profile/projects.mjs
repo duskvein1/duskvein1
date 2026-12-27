@@ -28,7 +28,7 @@ export function project({text,p},item,image) {
   const x=138, right=596, badgeX=right-badgeWidth;
   const color=p.cells[4];
   let body=`<defs><clipPath id="project-logo"><rect x="34" y="36" width="82" height="82" rx="15"/></clipPath></defs>`;
-  body+=motion(`<g clip-path="url(#project-logo)">${square(34,36,82,'#0A101C',15)}<image x="34" y="36" width="82" height="82" href="data:image/png;base64,${image.toString('base64')}"/></g>`,.05);
+  body+=motion(`<g clip-path="url(#project-logo)">${square(34,36,82,'#101010',15)}<image style="filter:grayscale(1)" x="34" y="36" width="82" height="82" href="data:image/png;base64,${image.toString('base64')}"/></g>`,.05);
   body+=motion(text(x,65,name,fit(name,badgeX-x-14,27))+
     rect(badgeX,36,badgeWidth,36,p.surface,7,` stroke="${p.cells[1]}" stroke-width="1.5"`)+
     text(badgeX+badgeWidth/2,60,badge,17,color,'middle'),.1,'rise');
@@ -58,7 +58,7 @@ export function projectWide({text,p},item,image) {
   const {name,badge,description,role,stack,status}=item;
   const badgeWidth=26+badge.length*10.4;
   let body=`<defs><clipPath id="project-logo"><rect x="38" y="42" width="96" height="96" rx="18"/></clipPath></defs>`;
-  body+=motion(`<g clip-path="url(#project-logo)">${square(38,42,96,'#0A101C',18)}<image x="38" y="42" width="96" height="96" href="data:image/png;base64,${image.toString('base64')}"/></g>`,.05);
+  body+=motion(`<g clip-path="url(#project-logo)">${square(38,42,96,'#101010',18)}<image style="filter:grayscale(1)" x="38" y="42" width="96" height="96" href="data:image/png;base64,${image.toString('base64')}"/></g>`,.05);
   const titleX=162, right=772, badgeX=right-badgeWidth;
   body+=motion(text(titleX,74,name,fit(name,badgeX-titleX-16,30))+
     rect(badgeX,44,badgeWidth,36,p.surface,7,` stroke="${p.cells[1]}" stroke-width="1.5"`)+
