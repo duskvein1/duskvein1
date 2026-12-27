@@ -1,0 +1,56 @@
+{
+  "capacity": 3,
+  "tasks": [
+    {
+      "id": "unit",
+      "slots": 2,
+      "cost": 5,
+      "command": [
+        "go",
+        "test",
+        "-race",
+        "./..."
+      ]
+    },
+    {
+      "id": "vet",
+      "slots": 1,
+      "cost": 2,
+      "command": [
+        "go",
+        "vet",
+        "./..."
+      ]
+    },
+    {
+      "id": "binary",
+      "needs": [
+        "unit",
+        "vet"
+      ],
+      "slots": 2,
+      "cost": 4,
+      "command": [
+        "go",
+        "build",
+        "-o",
+        "relaydag-demo",
+        "."
+      ]
+    },
+    {
+      "id": "smoke",
+      "needs": [
+        "binary"
+      ],
+      "slots": 1,
+      "cost": 1,
+      "timeout_seconds": 20,
+      "command": [
+        "./relaydag-demo",
+        "-plan",
+        "example.json"
+      ]
+    }
+  ]
+}

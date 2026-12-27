@@ -1,0 +1,36 @@
+name: RelayDAG checks
+on:
+  push:
+    paths:
+      - 'projects/relaydag/**'
+      - '.github/workflows/relaydag.yml'
+  pull_request:
+    paths:
+      - 'projects/relaydag/**'
+      - '.github/workflows/relaydag.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: projects/relaydag
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.24.x'
+          cache: false
+      - run: go vet ./...
+      - run: go test -race -count=10 ./...
+      - run: go run . -state demo.state example.json
+      - name: Verify resume skips completed commands
+        run: |
+          go run . -state demo.state example.json > resume.log 2>&1
+          grep -F '4/4 tasks already complete' resume.log
+          if grep -q '^start ' resume.log; then exit 1; fi
