@@ -10,7 +10,8 @@ export function compactCard(c, id, card, config, data, recent, portrait, sample)
     const photo = `<image x="12" y="12" width="164" height="160" preserveAspectRatio="xMidYMid meet" href="data:image/jpeg;base64,${portrait}"/>`;
     const body = photo + rect(188,28,1,128,p.border) +
       text(201,94,name,Math.min(57,Math.floor(226/name.length)),p.ink) +
-      text(202,125,'@'+username,16,p.muted);
+      text(202,125,'@'+username,16,p.muted) +
+      text(202,151,config.location+' · UTC+3',14,p.muted);
     return {w,h:184,alt:card.alt,body};
   }
   if (id === 'stack') {
@@ -54,7 +55,7 @@ export function compactCard(c, id, card, config, data, recent, portrait, sample)
     case 'projects':
       title = 'Current projects'; rows = []; break;
     case 'footer':
-      title = 'Everything up-to-date'; rows = [['',config.vibe.tagline]]; break;
+      title = 'Everything up-to-date'; rows = [['© '+config.name,config.vibe.tagline]]; break;
     default: {
       const match = /^project-(\d+)$/.exec(id);
       if (!match) return null;

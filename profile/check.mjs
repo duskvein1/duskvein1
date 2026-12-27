@@ -11,7 +11,7 @@ const expectedLinks = [config.portfolio];
 for (const item of config.projects) {
   expectedLinks.push(...[item.actions.find(a=>a.url)?.url,...item.actions.map(a=>a.url)].filter(Boolean));
 }
-if (config.links.length>1) expectedLinks.push(...config.links.map(item=>item.url));
+for (const link of config.links) assert.ok(readme.includes(`<a href="${link.url}">${link.name}</a>`));
 assert.deepEqual([...readme.matchAll(/<a href="([^"]+)"><picture>/g)].map(m=>m[1].replaceAll('&amp;','&')),expectedLinks);
 const compactSources = [...readme.matchAll(/<source media="\(max-width: 700px\)" srcset="profile\/cards\/([\w-]+)-compact.svg">/g)];
 for (const [,id] of compactSources) {
@@ -23,7 +23,7 @@ for (const [,id] of compactSources) {
 }
 const desktop = readme.replace(/<source media="\(max-width: 700px\)"[^>]+>/g,'');
 const pictures = [...desktop.matchAll(/<picture><source media="\(prefers-color-scheme: dark\)" srcset="profile\/cards\/([\w-]+)-dark.svg"><img(?: align="top")? width="(\d+%?)" src="profile\/cards\/\1-light.svg" alt="([^"]+)"><\/picture>/g)];
-const expectedCards=11+(config.links.length>1?config.links.length:0)+3*config.projects.length+1;
+const expectedCards=11+(config.projects.length ? 1+3*config.projects.length : 0);
 assert.equal(pictures.length,expectedCards,'Each image needs both themes and alt text');
 assert.deepEqual(files.sort(),pictures.flatMap(([,id])=>[id+'-dark.svg',id+'-light.svg']).concat(compactSources.map(([,id])=>id+'-compact.svg')).sort());
 
@@ -82,7 +82,7 @@ for (const [,id,width] of pictures) {
     }
     if (id==='rhythm') {
       assert.equal(Array.from(doc.getElementsByTagName('rect')).filter(element=>element.hasAttribute('data-hour')).length,24,file);
-      assert.ok(labels.some(label=>label.startsWith('COMMIT HOURS · UTC+7 ·')),file);
+      assert.ok(labels.some(label=>label.startsWith('COMMIT HOURS · UTC+3 ·')),file);
     }
     if (id==='spotlight') assert.ok(labels.includes('Open source & PR spotlight'),file);
     if (labels.includes('Sample data')) samples.push(file);

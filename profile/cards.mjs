@@ -49,7 +49,7 @@ export function header(c,config,avatar) {
   const handleW = Math.round(handle.length * 14.8);
   const statusPill = rect(1018,32,226,34,p.surface,17,` stroke="${p.border}" stroke-width="1.5"`)+
     `<circle class="pulse-dot" cx="1038" cy="49" r="4.5" fill="${p.ok}"/>`+
-    text(1052,54,'AFTER DARK · GMT+7',14,p.muted);
+    text(1052,54,'AFTER DARK · UTC+3',14,p.muted);
 
   const linkPill = rect(894,370,350,40,p.surface,10,` stroke="${p.cells[2]}" stroke-width="1.5"`)+
     text(1204,396,site,fit(site,282,18),p.cells[4],'end')+
@@ -230,7 +230,7 @@ export function languages(c,data,sample,focus) {
   return card(630,405,label+' — '+(shares.map(s=>s.name+' '+s.percent+'%').join(', ')||'No language data'),body);
 }
 
-export function rhythm(c,data,sample,timeZone='Asia/Ho_Chi_Minh') {
+export function rhythm(c,data,sample,timeZone='Asia/Kuwait') {
   const {p,text} = c;
   const weekdays = weekdayRhythm(data.days);
   const mom = monthlyMomentum(data.days,12);
@@ -247,8 +247,8 @@ export function rhythm(c,data,sample,timeZone='Asia/Ho_Chi_Minh') {
   const evening = hours.slice(19,24).reduce((sum,n)=>sum+n,0)+hours.slice(0,2).reduce((sum,n)=>sum+n,0);
   const eveningShare = totalHours ? Math.round(evening/totalHours*100) : 0;
   const hourSummary = hasHourSample
-    ? `UTC+7 · ${totalHours} commits · peak ${String(peakHour.hour).padStart(2,'0')}:00 · ${eveningShare}% after 19h`
-    : 'UTC+7 · hour sample unavailable';
+    ? `UTC+3 · ${totalHours} commits · peak ${String(peakHour.hour).padStart(2,'0')}:00 · ${eveningShare}% after 19h`
+    : 'UTC+3 · hour sample unavailable';
   let body = title(c,'pulse','Coding rhythm') + text(1240,59,summary,19,p.muted,'end');
   body += text(38,104,'BY WEEKDAY',14,p.cells[4]);
   weekdays.forEach(({label,count},i)=>{
@@ -430,7 +430,7 @@ export function footer(c,config) {
       `<path d="M1221 44l6 6 12-13" fill="none" stroke="${p.ok}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`,1.5,'rise') +
     rect(38,76,1204,1.2,p.border) +
     sprite('moon',38,94,3.2,p) + steam + sprite('coffee',72,97,3.2,p) +
-    text(110,111,tagline,17,p.muted) +
-    text(1241,111,`${config?.location ?? 'Vietnam'} · UTC+7`,16,p.muted,'end');
-  return card(1280,132,`git push origin main — Everything up-to-date. ${tagline}`,body);
+    text(110,111,`© ${config.name} · ${tagline}`,17,p.muted) +
+    text(1241,111,`${config.location} · UTC+3`,16,p.muted,'end');
+  return card(1280,132,`git push origin main — Everything up-to-date. © ${config.name} · ${tagline}`,body);
 }

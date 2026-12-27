@@ -8,7 +8,7 @@ import { projectHeading, projectWide, projectWideAction } from './projects.mjs';
 const here = path => new URL(path,import.meta.url);
 const json = async path => JSON.parse(await readFile(here(path),'utf8'));
 const config = await json('config.json');
-if (!config.projects.length || config.links.length>4) throw new Error('Set projects and no more than 4 links in config.json.');
+if (config.links.length>4) throw new Error('Set no more than 4 links in config.json.');
 let data;
 try { data=await json('data/github.json'); }
 catch (err) { if (err.code!=='ENOENT') throw err; }
@@ -32,9 +32,6 @@ for (const [i,item] of config.projects.entries()) {
   projectRows.push([[id,c=>projectWide(c,item,image),item.actions.find(action=>action.url)?.url]]);
   projectRows.push(item.actions.map(({url},j)=>[id+'-action-'+(j+1),c=>projectWideAction(c,item,j),url]));
 }
-const linkRow = config.links.length===1
-  ? []
-  : config.links.map((item,i)=>['link-'+(i+1), c=>draw.link(c,item), item.url, 23]);
 const rows = [
   [['header', c=>draw.header(c,config,portrait),config.portfolio]],
   [['vibe', c=>draw.vibe(c,config)],['mindset', c=>draw.mindset(c,config)]],
@@ -44,9 +41,8 @@ const rows = [
   [['rhythm', c=>draw.rhythm(c,data,sample,config.timeZone)]],
   [['spotlight', c=>draw.spotlight(c,data,sample,config.username)]],
   [['streak', c=>draw.streak(c,data,sample)]],
-  [['projects', projectHeading]],
+  config.projects.length ? [['projects', projectHeading]] : [],
   ...projectRows,
-  linkRow,
   [['footer', c=>draw.footer(c,config)]],
 ];
 
@@ -82,6 +78,10 @@ for (const row of rows.filter(row=>row.length)) {
     readme.push(`<p align="center">\n  ${pictures.join('\n  ')}${isProject?'':'\n</p>'}`);
   }
 }
-readme.splice(2, 0, '<p align="center"><a href="https://x.com/ma_nseenakm">X · @ma_nseenakm</a> · <a href="https://open.spotify.com/user/31d5c6nqrlixapkpzkivlirr5dvy">Spotify</a></p>');
+const links = config.links.map(({name,url})=>{
+  if (new URL(url).protocol !== 'https:') throw new Error('Use an HTTPS profile link.');
+  return `<a href="${xml(url)}">${xml(name)}</a>`;
+});
+if (links.length) readme.splice(2,0,`<p align="center">${links.join(' · ')}</p>`);
 await writeFile(here('../README.md'),readme.join('\n\n')+'\n');
 console.log(`Rendered ${rows.flat().length*2} SVGs and README.md (${sample?'Sample data':'GitHub @'+config.username}).`);

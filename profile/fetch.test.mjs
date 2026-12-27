@@ -74,11 +74,7 @@ test('collects repos, own languages, commit hours, featured metadata, and PRs', 
     days: [{ date: '2025-01-04', count: 0, level: 0 }, { date: '2025-01-05', count: 6, level: 4 }], recent: [],
     commitTimes: [{ date: recentIso }],
     pulls: [{ title: 'Improve parser', repo: 'neyuki-lang/neyuki', number: 12, url: 'https://github.com/neyuki-lang/neyuki/pull/12', state: 'merged', updatedAt: '2026-01-02T00:00:00Z' }], pullCount: 46,
-    featured: [
-      { name: 'CaLeb-Nguy3n/neyuki', stars: 8, pushedAt: '2026-01-02T00:00:00Z' },
-      { name: 'CaLeb-Nguy3n/end4-dots-for-fedora-asahi-remix', stars: 2, pushedAt: '2026-01-02T00:00:00Z' },
-      { name: 'CaLeb-Nguy3n/esp8266-deauther', stars: 2, pushedAt: '2026-01-02T00:00:00Z' },
-    ],
+    featured: [],
   });
 });
 
