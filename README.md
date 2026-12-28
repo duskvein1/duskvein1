@@ -4,7 +4,7 @@
   <a href="https://w333.vercel.app"><picture><source media="(max-width: 700px)" srcset="profile/cards/header-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" src="profile/cards/header-light.svg" alt="W3 (@duskvein1) — Late-night vibe coder · macOS &amp; Linux · Kuwait · Visit my portfolio"></picture></a>
 </p>
 
-<p align="center"><a href="https://x.com/ma_nseenakm">X · @ma_nseenakm</a> · <a href="https://open.spotify.com/user/31d5c6nqrlixapkpzkivlirr5dvy">Spotify</a> · <a href="https://w333.vercel.app">w333.vercel.app</a></p>
+<p align="center"><a href="https://github.com/duskvein1/XwormKiller">XwormKiller · فاحص XWorm لويندوز</a> · <a href="https://x.com/ma_nseenakm">X · @ma_nseenakm</a> · <a href="https://open.spotify.com/user/31d5c6nqrlixapkpzkivlirr5dvy">Spotify</a> · <a href="https://w333.vercel.app">w333.vercel.app</a></p>
 
 <p align="center">
   <picture><source media="(max-width: 700px)" srcset="profile/cards/vibe-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/vibe-dark.svg"><img width="390" src="profile/cards/vibe-light.svg" alt="Space and vibe — HOME: Kuwait · UTC+3, DAILY OS: macOS &amp; Linux, FLOW: Late-night vibe coding, SWEET SPOT: Small &amp; mid-sized builds"></picture>
