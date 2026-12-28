@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/about-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 2a15baf XwormKiller / main — Bundle native runtime libraries and verify the Arabic window on Windows (28 Dec 2026 10:02 GMT+3). 1f827f4 XwormKiller / main — Publish Arabic Windows scanner with reviewable cleanup and bilingual … (28 Dec 2026 10:00 GMT+3). f143c7c XwormKiller / main — Initial commit (28 Dec 2026 04:43 GMT+3). 73a4f93 RelayDAG / dist/v0.1.0 — Store verified v0.1.0 distribution archives and checksums (28 Dec 2026 03:53 GMT+3). 825d717 RelayDAG / dist/v0.1.0 — Document installation, scheduling and recovery with a standalone quic… (28 Dec 2026 03:51 GMT+3). 60ee7f6 RelayDAG / dist/v0.1.0 — Move RelayDAG into its standalone Go module and run CI from the repos… (28 Dec 2026 00:30 GMT+3)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/about-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 2aa4b96 XwormKiller / main — Show the Po7 edition in the guides and retire its release upload job (28 Dec 2026 23:08 GMT+3). b5492eb XwormKiller / main — Credit Po7 for the Arabic edition and bundle the license notices (28 Dec 2026 23:06 GMT+3). c2f7748 XwormKiller / main — Refresh contributor attribution for the Arabic edition (28 Dec 2026 20:18 GMT+3). 84c309b RelayDAG / main — Add a bug report template for workflow scheduling and recovery (#3) (28 Dec 2026 18:17 GMT+3). 6f8aea6 RelayDAG / community/workflow-bug-report — Add a bug report template for workflow scheduling and recovery (28 Dec 2026 18:17 GMT+3). 57bc5f6 RelayDAG / community/workflow-bug-report — Clarify the preview, execution and resume steps (#2) (28 Dec 2026 18:16 GMT+3)"></picture>
 </p>
 
 <p align="center">
@@ -20,20 +20,20 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="390" src="profile/cards/stats-light.svg" alt="Commits 18, PRs 1, Issues 0, Stars 0, Repos 4. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="390" src="profile/cards/stats-light.svg" alt="Commits 27, PRs 3, Issues 1, Stars 1, Repos 4. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="390" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — C# 79%, JavaScript 14%, HTML 5%, Go 2%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/rhythm-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 3/366d · Avg 8/day. Peak weekday: Mon (8). Peak month: Dec (16). Commit hour chart uses 18 public commits in Asia/Kuwait; peak hour 04:00 with 6 (22% between 19:00 and 01:59)."></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/rhythm-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 3/366d · Avg 12/day. Peak weekday: Mon (20). Peak month: Dec (28). Commit hour chart uses 27 public commits in Asia/Kuwait; peak hour 18:00 with 9 (26% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/spotlight-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 1 public pull requests across duskvein1/RelayDAG. duskvein1/RelayDAG #1 Store verified v0.1.0 distribution archives and checksums (open)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/spotlight-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 4 public pull requests across duskvein1/duskvein1, duskvein1/RelayDAG. duskvein1/duskvein1 #2 Feature XwormKiller in the profile header (merged). duskvein1/RelayDAG #3 Add a bug report template for workflow scheduling and recovery (merged). duskvein1/RelayDAG #2 Clarify the preview, execution and resume steps (merged). duskvein1/RelayDAG #1 Store verified v0.1.0 distribution archives and checksums (open)"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/streak-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 24 (Dec 28, 2025 – Dec 28, 2026). Current streak 2d (Dec 27 – Dec 28, 2026). Longest streak 2d (Dec 27 – Dec 28, 2026)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/streak-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 36 (Dec 28, 2025 – Dec 28, 2026). Current streak 2d (Dec 27 – Dec 28, 2026). Longest streak 2d (Dec 27 – Dec 28, 2026)"></picture>
 </p>
 
 <p align="center">
