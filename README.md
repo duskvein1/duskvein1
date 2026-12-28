@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/about-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — f143c7c XwormKiller / main — Initial commit (28 Dec 2026 04:43 GMT+3). 73a4f93 RelayDAG / dist/v0.1.0 — Store verified v0.1.0 distribution archives and checksums (28 Dec 2026 03:53 GMT+3). 825d717 RelayDAG / dist/v0.1.0 — Document installation, scheduling and recovery with a standalone quic… (28 Dec 2026 03:51 GMT+3). 60ee7f6 RelayDAG / dist/v0.1.0 — Move RelayDAG into its standalone Go module and run CI from the repos… (28 Dec 2026 00:30 GMT+3). c1beee6 RelayDAG / dist/v0.1.0 — Initial commit (28 Dec 2026 00:28 GMT+3). 88c3ec8 duskvein / main — Add files via upload (04 Sept 2026 04:25 GMT+3)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/about-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 2a15baf XwormKiller / main — Bundle native runtime libraries and verify the Arabic window on Windows (28 Dec 2026 10:02 GMT+3). 1f827f4 XwormKiller / main — Publish Arabic Windows scanner with reviewable cleanup and bilingual … (28 Dec 2026 10:00 GMT+3). f143c7c XwormKiller / main — Initial commit (28 Dec 2026 04:43 GMT+3). 73a4f93 RelayDAG / dist/v0.1.0 — Store verified v0.1.0 distribution archives and checksums (28 Dec 2026 03:53 GMT+3). 825d717 RelayDAG / dist/v0.1.0 — Document installation, scheduling and recovery with a standalone quic… (28 Dec 2026 03:51 GMT+3). 60ee7f6 RelayDAG / dist/v0.1.0 — Move RelayDAG into its standalone Go module and run CI from the repos… (28 Dec 2026 00:30 GMT+3)"></picture>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="390" src="profile/cards/stats-light.svg" alt="Commits 18, PRs 1, Issues 0, Stars 0, Repos 4. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="390" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — JavaScript 69%, HTML 22%, Go 9%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="390" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — C# 79%, JavaScript 14%, HTML 5%, Go 2%"></picture>
 </p>
 
 <p align="center">
