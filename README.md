@@ -20,20 +20,20 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="390" src="profile/cards/stats-light.svg" alt="Commits 28, PRs 4, Issues 1, Stars 1, Repos 4. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="390" src="profile/cards/stats-light.svg" alt="Commits 28, PRs 5, Issues 1, Stars 1, Repos 4. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="390" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — C# 79%, JavaScript 14%, HTML 5%, Go 2%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/rhythm-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 4/367d · Avg 9.5/day. Peak weekday: Mon (20). Peak month: Dec (30). Commit hour chart uses 28 public commits in Asia/Kuwait; peak hour 18:00 with 9 (25% between 19:00 and 01:59)."></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/rhythm-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 4/367d · Avg 9.8/day. Peak weekday: Mon (20). Peak month: Dec (31). Commit hour chart uses 28 public commits in Asia/Kuwait; peak hour 18:00 with 9 (25% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/spotlight-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 4 public pull requests across duskvein1/duskvein1, duskvein1/RelayDAG. duskvein1/duskvein1 #2 Feature XwormKiller in the profile header (merged). duskvein1/RelayDAG #3 Add a bug report template for workflow scheduling and recovery (merged). duskvein1/RelayDAG #2 Clarify the preview, execution and resume steps (merged). duskvein1/RelayDAG #1 Store verified v0.1.0 distribution archives and checksums (open)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/spotlight-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 5 public pull requests across duskvein1/duskvein1, duskvein1/RelayDAG. duskvein1/duskvein1 #3 Remove the XwormKiller header link (merged). duskvein1/duskvein1 #2 Feature XwormKiller in the profile header (merged). duskvein1/RelayDAG #3 Add a bug report template for workflow scheduling and recovery (merged). duskvein1/RelayDAG #2 Clarify the preview, execution and resume steps (merged)"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/streak-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 38 (Dec 28, 2025 – Dec 29, 2026). Current streak 3d (Dec 27 – Dec 29, 2026). Longest streak 3d (Dec 27 – Dec 29, 2026)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/streak-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 39 (Dec 28, 2025 – Dec 29, 2026). Current streak 3d (Dec 27 – Dec 29, 2026). Longest streak 3d (Dec 27 – Dec 29, 2026)"></picture>
 </p>
 
 <p align="center">
