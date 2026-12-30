@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/about-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — c45ad39 GreenPulse / main — GreenPulse: automated daily color and profile snapshot 2026-12-30 (30 Dec 2026 00:48 GMT+3). f2f17ee GreenPulse / main — Draw and save a random daily green in the GreenPulse calendar (30 Dec 2026 00:47 GMT+3). aa7537c GreenPulse / main — GreenPulse: automated profile snapshot 2026-12-30 (30 Dec 2026 00:41 GMT+3). 37ff09a GreenPulse / main — Set up GreenPulse daily public profile snapshots (30 Dec 2026 00:40 GMT+3). 81972cb GreenPulse / main — Initial commit (30 Dec 2026 00:39 GMT+3). 0904acf Ramiq11 / main — Remove the OneDrive sync client: README.md (29 Dec 2026 06:57 GMT+3)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/about-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — a37cb4e EeveeSpotify-Arabic / main — Stage the verified Arabic lyrics builds in the 7.5.1 release draft (30 Dec 2026 05:47 GMT+3). 1875312 EeveeSpotify-Arabic / main — Support SHA-256 checkouts in iOS build jobs and invoke the Arabic lyr… (30 Dec 2026 05:06 GMT+3). 0b6d693 EeveeSpotify-Arabic / main — Publish EeveeSpotify Arabic with on-device translation for timed and … (30 Dec 2026 05:03 GMT+3). dc0b3d6 EeveeSpotify-Arabic / main — Initial commit (30 Dec 2026 05:02 GMT+3). c45ad39 GreenPulse / main — GreenPulse: automated daily color and profile snapshot 2026-12-30 (30 Dec 2026 00:48 GMT+3). f2f17ee GreenPulse / main — Draw and save a random daily green in the GreenPulse calendar (30 Dec 2026 00:47 GMT+3)"></picture>
 </p>
 
 <p align="center">
@@ -20,12 +20,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="390" src="profile/cards/stats-light.svg" alt="Commits 43, PRs 6, Issues 1, Stars 1, Repos 5. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="390" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — C# 81%, JavaScript 14%, PowerShell 2%, Go 2%, Python 1%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="390" src="profile/cards/stats-light.svg" alt="Commits 50, PRs 6, Issues 1, Stars 1, Repos 6. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="390" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — Objective-C 41%, Swift 35%, C# 11%, Python 5%, C 4%, Other 4%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/rhythm-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 4/367d · Avg 14.3/day. Peak weekday: Tue (28). Peak month: Dec (56). Commit hour chart uses 46 public commits in Asia/Kuwait; peak hour 06:00 with 19 (26% between 19:00 and 01:59)."></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/rhythm-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 5/368d · Avg 13/day. Peak weekday: Tue (28). Peak month: Dec (64). Commit hour chart uses 50 public commits in Asia/Kuwait; peak hour 06:00 with 19 (24% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/streak-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 57 (Dec 28, 2025 – Dec 29, 2026). Current streak 3d (Dec 27 – Dec 29, 2026). Longest streak 3d (Dec 27 – Dec 29, 2026)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/streak-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 65 (Dec 28, 2025 – Dec 30, 2026). Current streak 4d (Dec 27 – Dec 30, 2026). Longest streak 4d (Dec 27 – Dec 30, 2026)"></picture>
 </p>
 
 <p align="center">
