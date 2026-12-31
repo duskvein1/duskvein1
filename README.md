@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/about-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — c45ad39 GreenPulse / main — GreenPulse: automated daily color and profile snapshot 2026-12-30 (30 Dec 2026 00:48 GMT+3). f2f17ee GreenPulse / main — Draw and save a random daily green in the GreenPulse calendar (30 Dec 2026 00:47 GMT+3). aa7537c GreenPulse / main — GreenPulse: automated profile snapshot 2026-12-30 (30 Dec 2026 00:41 GMT+3). 37ff09a GreenPulse / main — Set up GreenPulse daily public profile snapshots (30 Dec 2026 00:40 GMT+3). 81972cb GreenPulse / main — Initial commit (30 Dec 2026 00:39 GMT+3). 0904acf Ramiq11 / main — Remove the OneDrive sync client: README.md (29 Dec 2026 06:57 GMT+3)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/about-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 90b7410 XwormKiller / main — Add hourly Windows protection, server controls, threat sources and re… (31 Dec 2026 03:49 GMT+3). 9d1f939 XwormKiller / main — Release XwormKiller 4.8.0 with the Arabic protection center, YARA-X a… (31 Dec 2026 03:07 GMT+3). 6b8b0c3 GreenPulse / main — GreenPulse: automated daily color and profile snapshot 2026-12-31 (31 Dec 2026 02:40 GMT+3). c45ad39 GreenPulse / main — GreenPulse: automated daily color and profile snapshot 2026-12-30 (30 Dec 2026 00:48 GMT+3). f2f17ee GreenPulse / main — Draw and save a random daily green in the GreenPulse calendar (30 Dec 2026 00:47 GMT+3). aa7537c GreenPulse / main — GreenPulse: automated profile snapshot 2026-12-30 (30 Dec 2026 00:41 GMT+3)"></picture>
 </p>
 
 <p align="center">
@@ -20,12 +20,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="390" src="profile/cards/stats-light.svg" alt="Commits 46, PRs 6, Issues 1, Stars 1, Repos 5. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="390" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — C# 81%, JavaScript 14%, PowerShell 2%, Go 2%, Python 1%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="390" src="profile/cards/stats-light.svg" alt="Commits 49, PRs 6, Issues 1, Stars 1, Repos 5. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="390" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — C# 85%, JavaScript 11%, PowerShell 2%, Go 1%, Python 1%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/rhythm-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 5/368d · Avg 12/day. Peak weekday: Tue (28). Peak month: Dec (59). Commit hour chart uses 46 public commits in Asia/Kuwait; peak hour 06:00 with 19 (26% between 19:00 and 01:59)."></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/rhythm-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 6/369d · Avg 10.5/day. Peak weekday: Tue (28). Peak month: Dec (62). Commit hour chart uses 49 public commits in Asia/Kuwait; peak hour 06:00 with 19 (24% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/streak-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 60 (Dec 28, 2025 – Dec 30, 2026). Current streak 4d (Dec 27 – Dec 30, 2026). Longest streak 4d (Dec 27 – Dec 30, 2026)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/streak-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 63 (Dec 28, 2025 – Dec 31, 2026). Current streak 5d (Dec 27 – Dec 31, 2026). Longest streak 5d (Dec 27 – Dec 31, 2026)"></picture>
 </p>
 
 <p align="center">
