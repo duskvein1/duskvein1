@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/about-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — b11528d UnhobbleX / fix/benchmark-final-read — Keep late frames out of completed benchmark windows (01 Jan 2027 04:08 GMT+3). 6c394ff omacom/omarchy — Recognize German and Greek requests to start a new Omi conversation (#26087) (01 Jan 2027 03:39 GMT+3). 27e3a8a GreenPulse / main — GreenPulse: automated daily color and profile snapshot 2027-01-01 (01 Jan 2027 02:39 GMT+3). 07841e3 omarchy / fix/cli-nonlogin-env — Keep omarchy dev unlink available when a linked checkout moves (31 Dec 2026 20:54 GMT+3). 2707622 omarchy / fix/claude-usage-journal — Avoid rewriting the Claude usage index when a long chat grows (31 Dec 2026 20:39 GMT+3). 2ec54c0 omarchy / fix/cli-nonlogin-env — Load the Omarchy environment for non-login CLI calls (31 Dec 2026 20:25 GMT+3)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/about-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 069be9d register / main — Add DNS and Vercel verification records for w3.is-a.dev (01 Jan 2027 12:41 GMT+3). 478b743 omarchy / fix/count-codex-rollouts-once — Count each Codex rollout once across session directories (01 Jan 2027 08:16 GMT+3). d67741e RelayDAG / improve/ignore-build-output — Ignore the local relaydag executable (01 Jan 2027 07:28 GMT+3). b11528d UnhobbleX / fix/benchmark-final-read — Keep late frames out of completed benchmark windows (01 Jan 2027 04:08 GMT+3). 6c394ff omacom/omarchy — Recognize German and Greek requests to start a new Omi conversation (#26087) (01 Jan 2027 03:39 GMT+3). 27e3a8a GreenPulse / main — GreenPulse: automated daily color and profile snapshot 2027-01-01 (01 Jan 2027 02:39 GMT+3)"></picture>
 </p>
 
 <p align="center">
@@ -20,20 +20,20 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="390" src="profile/cards/stats-light.svg" alt="Commits 52, PRs 11, Issues 1, Stars 1, Repos 8. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="390" src="profile/cards/stats-light.svg" alt="Commits 52, PRs 14, Issues 1, Stars 1, Repos 9. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="390" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — C# 85%, JavaScript 11%, PowerShell 2%, Go 1%, Python 1%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/rhythm-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 7/370d · Avg 10.6/day. Peak weekday: Tue (28). Peak month: Dec (69). Commit hour chart uses 52 public commits in Asia/Kuwait; peak hour 06:00 with 19 (23% between 19:00 and 01:59)."></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/rhythm-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 7/370d · Avg 11.1/day. Peak weekday: Tue (28). Peak month: Dec (69). Commit hour chart uses 52 public commits in Asia/Kuwait; peak hour 06:00 with 19 (23% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/spotlight-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 11 public pull requests across CachyOS/scx-manager, duskvein1/duskvein1, duskvein1/RelayDAG, omacom/omarchy, villevu/UnhobbleX. villevu/UnhobbleX #80 Keep late frames out of completed benchmark windows (open). omacom/omarchy #26087 Recognize German and Greek requests to start a new Omi conversation (merged). omacom/omarchy #26094 Load the Omarchy environment for non-login CLI calls (open). omacom/omarchy #26096 Avoid rewriting the Claude usage index when a long chat grows (open)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/spotlight-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 14 public pull requests across CachyOS/scx-manager, duskvein1/duskvein1, duskvein1/RelayDAG, is-a-dev/register, omacom/omarchy, villevu/UnhobbleX. is-a-dev/register #68996 Add DNS and Vercel verification records for w3.is-a.dev (open). omacom/omarchy #26217 Count each Codex rollout once across active and archived sessions (open). villevu/UnhobbleX #80 Keep late frames out of completed benchmark windows (open). omacom/omarchy #26087 Recognize German and Greek requests to start a new Omi conversation (merged)"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/streak-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 74 (Dec 28, 2025 – Jan 1, 2027). Current streak 6d (Dec 27, 2026 – Jan 1, 2027). Longest streak 6d (Dec 27, 2026 – Jan 1, 2027)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/streak-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 78 (Dec 28, 2025 – Jan 1, 2027). Current streak 6d (Dec 27, 2026 – Jan 1, 2027). Longest streak 6d (Dec 27, 2026 – Jan 1, 2027)"></picture>
 </p>
 
 <p align="center">
