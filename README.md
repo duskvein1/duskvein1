@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px)" srcset="profile/cards/spotlight-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 17 public pull requests across CachyOS/scx-manager, duskvein1/duskvein1, duskvein1/RelayDAG, is-a-dev/register, omacom/omarchy, villevu/UnhobbleX. omacom/omarchy #26373 Reduce allocations when counting Pi and omp usage (open). omacom/omarchy #26362 Detect and rebuild truncated UKIs on the boot partition (open). omacom/omarchy #26359 Catch same-second pacman updates during the first boot rebuild (open). is-a-dev/register #68996 Add DNS and Vercel verification records for w3.is-a.dev (open)"></picture>
+  <picture><source media="(max-width: 700px)" srcset="profile/cards/spotlight-compact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 17 public pull requests across CachyOS/scx-manager, duskvein1/duskvein1, duskvein1/RelayDAG, is-a-dev/register, omacom/omarchy, villevu/UnhobbleX. omacom/omarchy #26359 Catch same-second pacman updates during the first boot rebuild (open). omacom/omarchy #26373 Reduce allocations when counting Pi and omp usage (open). omacom/omarchy #26362 Detect and rebuild truncated UKIs on the boot partition (open). is-a-dev/register #68996 Add DNS and Vercel verification records for w3.is-a.dev (open)"></picture>
 </p>
 
 <p align="center">
